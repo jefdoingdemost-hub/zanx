@@ -1,0 +1,45 @@
+
+:root{
+  --zanx-bg: #000000;
+  --zanx-surface: #d5eaef;
+  --zanx-accent: #adcfe8;
+  --zanx-text: #ffffff;
+}
+
+.header-hero {
+  background: var(--zanx-bg) url('/static/header.jpg') center/cover no-repeat;
+  border-radius: 12px;
+  padding: 60px 28px;
+  margin: 18px 0;
+  color: var(--zanx-text);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+.header-hero h1{
+  margin:0; font-size:34px; letter-spacing:1px;
+}
+.header-hero p{opacity:.9; margin-top:8px;}
+.btn{ background: var(--zanx-accent); }
+.card{ background: var(--zanx-surface); color: var(--zanx-text); }
+.brand{ color: var(--zanx-accent); }
+
+
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: #0b0b0c; color: #eaeaea; }
+a { color: #8ec5ff; text-decoration: none; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.nav { display: flex; gap: 16px; align-items: center; padding: 12px 0; }
+.brand { font-weight: 800; letter-spacing: 1px; }
+.card { background: #121215; border: 1px solid #1f1f26; border-radius: 14px; padding: 18px; margin: 14px 0; }
+.btn { background: #8a63ff; border: none; padding: 10px 16px; border-radius: 10px; color: #fff; cursor: pointer; font-weight: 700; }
+.btn.secondary { background: #2a2a33; }
+.btn.danger { background: #ff4d4d; }
+.input, textarea, select { width: 100%; background: #0f0f13; border: 1px solid #2c2c35; color: #fff; padding: 10px 12px; border-radius: 10px; }
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.header { display:flex; align-items:center; justify-content:space-between; }
+.badge { background:#222232; border:1px solid #2a2a3a; padding:4px 8px; border-radius:8px; font-size:12px; color:#c9c9d6;}
+footer { opacity: .7; font-size: 13px; padding: 32px 0; }
+hr { border-color: #1f1f26; }
+.flash { padding: 10px 14px; background: #1e2a1e; border: 1px solid #274327; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #1f1f26; text-align: left; }

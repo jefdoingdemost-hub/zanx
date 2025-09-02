@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Complete Your Application</h1>
+<p class="badge">Payment verified ✅</p>
+<form class="grid" method="post" enctype="multipart/form-data" action="{{ url_for('submit_application') }}">
+  <div class="grid grid-2">
+    <div>
+      <label>Artist / Stage Name</label>
+      <input class="input" required name="name" placeholder="Your name">
+    </div>
+    <div>
+      <label>Email</label>
+      <input class="input" type="email" required name="email" placeholder="you@example.com">
+    </div>
+  </div>
+  <div>
+    <label>Links (Spotify, Audiomack, socials)</label>
+    <textarea class="input" name="links" rows="3" placeholder="Paste links here"></textarea>
+  </div>
+  <div>
+    <label>Upload Demo (mp3/wav, max 30MB)</label>
+    <input class="input" type="file" required name="demo">
+  </div>
+  <input type="hidden" name="session_id" value="{{ session_id }}">
+  <div>
+    <button class="btn">Submit Application</button>
+  </div>
+</form>
+{% endblock %}

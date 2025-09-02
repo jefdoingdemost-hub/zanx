@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="header">
+  <h1>Welcome to Zanx Records</h1>
+  <a class="btn" href="{{ url_for('apply') }}">Apply ($2)</a>
+</div>
+<p>Artists: drop your demo, pay a small application fee, and we'll review. Tap in 👇🏽</p>
+
+<h2>News & Alerts</h2>
+{% if news_items %}
+  {% for n in news_items %}
+    <div class="card">
+      <div class="header">
+        <div><strong>{{ n.title }}</strong></div>
+        <span class="badge">{{ n.created_at.strftime('%Y-%m-%d %H:%M') }}</span>
+      </div>
+      <div style="white-space:pre-wrap;">{{ n.body }}</div>
+    </div>
+  {% endfor %}
+{% else %}
+  <div class="card">No news yet. Check back soon.</div>
+{% endif %}
+{% endblock %}

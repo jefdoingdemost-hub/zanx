@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Edit News</h1>
+<form method="post" class="grid">
+  <input class="input" name="title" value="{{ news.title }}" required>
+  <textarea class="input" name="body" rows="6" required>{{ news.body }}</textarea>
+  <button class="btn">Save</button>
+</form>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Apply to Zanx Records</h1>
+<ol>
+  <li>Hit the button to pay the $2 application fee.</li>
+  <li>You'll be redirected back to complete your application.</li>
+</ol>
+<form method="post" action="{{ url_for('create_checkout_session') }}">
+  <button class="btn">Pay $2 & Continue</button>
+</form>
+<p style="opacity:.7;">We use Stripe for secure payments. No card details are stored on our servers.</p>
+{% endblock %}

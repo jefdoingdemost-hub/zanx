@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zanx Records</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="brand">🟣 ZANX RECORDS</div>
+      <div style="margin-left:auto;">
+        <a href="{{ url_for('index') }}">Home</a>
+        <span style="opacity:.5;"> | </span>
+        <a href="{{ url_for('apply') }}">Apply</a>
+        {% if current_user.is_authenticated %}
+          <span style="opacity:.5;"> | </span>
+          <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+          <span style="opacity:.5;"> | </span>
+          <a href="{{ url_for('logout') }}">Logout</a>
+        {% endif %}
+      </div>
+    </div>
+    {% with messages = get_flashed_messages() %}
+
+    <div class="header-hero card" role="banner" aria-label="Zanx Records header">
+      <h1>Zanx Records — Submit Your Sound</h1>
+      <p>Use the link below to apply. $2 application fee. We review every demo.</p>
+    </div>
+
+      {% if messages %}
+        {% for m in messages %}<div class="flash">{{ m }}</div>{% endfor %}
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+    <footer>
+      <hr />
+      <div>Zanx Records © {{ now.year }} — built for Skym</div>
+    </footer>
+  </div>
+</body>
+</html>
